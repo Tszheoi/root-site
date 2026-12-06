@@ -64,6 +64,13 @@
       "hideHost": false
     },
     {
+      "name": "远程打印",
+      "url": "https://print.tszheoi-law.top/",
+      "tag": "打印",
+      "note": "需密码 · 上传文件即打印（HP1020）",
+      "hideHost": false
+    },
+    {
       "name": "邮件记录",
       "url": "https://tszheoi-law.top/map/mail",
       "tag": "记录",
