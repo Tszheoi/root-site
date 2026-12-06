@@ -455,7 +455,7 @@ export async function onRequest(ctx) {
 
       if (action === 'login') {
         if (String(body.pw || '') !== c.password) return HTML(LOGIN('密码不对'), 401);
-        const cookie = `${COOKIE}=${encodeURIComponent(await makeSession(c.secret, 'admin'))}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${SESSION_DAYS * 86400}`;
+        const cookie = `${COOKIE}=${encodeURIComponent(await makeSession(c.secret, 'admin'))}; Path=/; HttpOnly; Secure; SameSite=Lax`;
         if (ct.includes('application/json')) return JSONR({ ok: true, role: 'admin' }, 200, { 'set-cookie': cookie });
         return new Response(null, { status: 303, headers: { location: '/map/tsz', 'set-cookie': cookie } });
       }
@@ -511,7 +511,7 @@ export async function onRequest(ctx) {
 
     if (action === 'login') {
       if (String(body.pw || '') !== c.viewPw) return HTML(VIEW_LOGIN('密码不对'), 401);
-      const cookie = `${COOKIE}=${encodeURIComponent(await makeSession(c.secret, 'view'))}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${SESSION_DAYS * 86400}`;
+      const cookie = `${COOKIE}=${encodeURIComponent(await makeSession(c.secret, 'view'))}; Path=/; HttpOnly; Secure; SameSite=Lax`;
       return new Response(null, { status: 303, headers: { location: '/map', 'set-cookie': cookie } });
     }
 
