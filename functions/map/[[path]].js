@@ -6,7 +6,7 @@
 // 环境变量：ADMIN_PASSWORD（默认 6966@Map）、ADMIN_SECRET、
 //           GITHUB_TOKEN、GITHUB_REPO、GITHUB_BRANCH、GITHUB_FILE
 
-const COOKIE = 'map_admin';
+const COOKIE = 'map_admin_v2';
 const SESSION_DAYS = 30;
 
 // ---------- 工具 ----------
