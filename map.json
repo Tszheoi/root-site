@@ -71,6 +71,13 @@
       "hideHost": false
     },
     {
+      "name": "屏幕控制",
+      "url": "https://nas.tszheoi-law.top/tsz",
+      "tag": "工具",
+      "note": "需密码 · 熄屏 / 亮屏 / 状态查看",
+      "hideHost": false
+    },
+    {
       "name": "邮件记录",
       "url": "https://tszheoi-law.top/map/mail",
       "tag": "记录",
