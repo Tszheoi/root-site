@@ -1,24 +1,10 @@
 {
   "links": [
     {
-      "name": "Clash 控制台",
-      "url": "http://192.168.8.15:8088/",
+      "name": "NAS VPN",
+      "url": "https://nasvpn.tszheoi-law.top/",
       "tag": "工具",
-      "note": "启停 mihomo · 面板入口 · 内网",
-      "hideHost": false
-    },
-    {
-      "name": "Clash 面板",
-      "url": "http://192.168.8.15:9090/ui/",
-      "tag": "工具",
-      "note": "节点/延迟/流量 · secret 6ca55832a2acd2b0 · 内网",
-      "hideHost": false
-    },
-    {
-      "name": "Clash 控制台 · 远程",
-      "url": "http://100.117.30.48:8088/",
-      "tag": "隧道",
-      "note": "Tailscale 开启后可用",
+      "note": "密码 6966@NasVpn · 启停/选节点/模式 · 内外网同一入口",
       "hideHost": false
     },
     {
