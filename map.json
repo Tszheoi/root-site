@@ -1,6 +1,27 @@
 {
   "links": [
     {
+      "name": "Clash 面板 · 内网",
+      "url": "http://192.168.8.15:9090/ui/",
+      "tag": "工具",
+      "note": "mihomo 面板 · secret 见 NAS /tmp/mihomo-secret.txt · 需连家里 Wi-Fi",
+      "hideHost": false
+    },
+    {
+      "name": "Clash 面板 · Tailscale",
+      "url": "http://100.117.30.48:9090/ui/",
+      "tag": "隧道",
+      "note": "外出时用 · 需先开 Tailscale",
+      "hideHost": false
+    },
+    {
+      "name": "Watt Toolkit 说明",
+      "url": "https://github.com/BeyondDimension/SteamTools",
+      "tag": "工具",
+      "note": "Steam 加速 · 虚拟机内已装",
+      "hideHost": false
+    },
+    {
       "name": "主页",
       "url": "https://tszheoi-law.top/",
       "tag": "名片",
