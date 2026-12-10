@@ -1,17 +1,24 @@
 {
   "links": [
     {
-      "name": "Clash 面板 · 内网",
-      "url": "http://192.168.8.15:9090/ui/",
+      "name": "Clash 控制台",
+      "url": "http://192.168.8.15:8088/",
       "tag": "工具",
-      "note": "mihomo 面板 · secret 见 NAS /tmp/mihomo-secret.txt · 需连家里 Wi-Fi",
+      "note": "启停 mihomo · 面板入口 · 内网",
       "hideHost": false
     },
     {
-      "name": "Clash 面板 · Tailscale",
-      "url": "http://100.117.30.48:9090/ui/",
+      "name": "Clash 面板",
+      "url": "http://192.168.8.15:9090/ui/",
+      "tag": "工具",
+      "note": "节点/延迟/流量 · secret 6ca55832a2acd2b0 · 内网",
+      "hideHost": false
+    },
+    {
+      "name": "Clash 控制台 · 远程",
+      "url": "http://100.117.30.48:8088/",
       "tag": "隧道",
-      "note": "外出时用 · 需先开 Tailscale",
+      "note": "Tailscale 开启后可用",
       "hideHost": false
     },
     {
