@@ -1,1 +1,1 @@
-{"cmd": "vpn", "ok": false, "error": "name 'delete_file' is not defined", "id": "20261210170803-eea61945", "ts": 1796922561}
+{"cmd": "vpn-restart", "ok": true, "out": "", "id": "20261210170803-eea61945", "ts": 1796922578}
